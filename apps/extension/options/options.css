@@ -1,0 +1,23 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+body {
+  margin: 0;
+  color: #172033;
+  font: 15px system-ui, sans-serif;
+}
+
+main {
+  max-width: 560px;
+  padding: 24px;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+input,
+button {
+  border-radius: 6px;
+  padding: 10px;
+  font: inherit;
+}
